@@ -1,208 +1,313 @@
  <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=260&color=0:080D19,35:1E1B4B,70:6D28D9,100:0891B2&text=G.%20SANTHIYA&fontSize=64&fontColor=FFFFFF&fontAlignY=38&desc=FULL-STACK%20WEB%20DEVELOPER%20%7C%20HNDIT&descSize=16&descAlignY=60&animation=fadeIn"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=300&color=0:020617,20:0F172A,45:312E81,70:6D28D9,100:06B6D4&text=SANTHIYA.G&fontSize=75&fontColor=FFFFFF&fontAlignY=38&desc=SOFTWARE%20DEVELOPER%20%7C%20DIGITAL%20ARCHITECT&descSize=15&descAlignY=58&animation=twinkling"/>
 
-<a href="https://github.com/santhiya739"><img src="https://img.shields.io/badge/⌘_GITHUB-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
-<a href="https://www.linkedin.com/in/santhiya-g93/"><img src="https://img.shields.io/badge/↗_LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-<a href="mailto:lalisasanthiya@gmail.com"><img src="https://img.shields.io/badge/✉_EMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-<a href="https://www.instagram.com/santhiya_.39/"><img src="https://img.shields.io/badge/◎_INSTAGRAM-C13584?style=for-the-badge&logo=instagram&logoColor=white"/></a>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=17&duration=2500&pause=800&color=22D3EE&center=true&vCenter=true&width=750&lines=INITIALIZING+DEVELOPER+PROFILE...;FULL-STACK+WEB+DEVELOPER;ENGINEERING+IDEAS+INTO+REALITY;BUILDING.+LEARNING.+EVOLVING."/>
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&duration=2800&pause=900&color=67E8F9&center=true&vCenter=true&width=750&lines=Building+Modern+Web+Applications;Transforming+Ideas+Into+Digital+Solutions;Code.+Create.+Innovate.+Improve."/>
+<a href="https://github.com/santhiya739">
+<img src="https://img.shields.io/badge/GITHUB-00D9FF?style=for-the-badge&logo=github&logoColor=black"/>
+</a>
+<a href="https://www.linkedin.com/in/santhiya-g93/">
+<img src="https://img.shields.io/badge/LINKEDIN-7C3AED?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+<a href="mailto:lalisasanthiya@gmail.com">
+<img src="https://img.shields.io/badge/EMAIL-EC4899?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
 
-<br/>
+<br/><br/>
 
-<sub>⌖ TRINCOMALEE, SRI LANKA &nbsp; ◈ &nbsp; HNDIT STUDENT</sub>
+<img src="https://komarev.com/ghpvc/?username=santhiya739&label=PROFILE+VISITORS&color=6D28D9&style=for-the-badge"/>
+
+**⌖ TRINCOMALEE, SRI LANKA &nbsp; // &nbsp; HNDIT STUDENT**
 
 </div>
 
 ---
 
-<h2 align="center">⌘ &nbsp; DEVELOPER PROFILE</h2>
+<div align="center">
 
-### Hello, World! 
+### ⟢ 00 — SYSTEM IDENTITY
 
-I'm **G. Santhiya**, an aspiring **Full-Stack Web Developer** currently pursuing a Higher National Diploma in Information Technology (HNDIT).
+`DEVELOPER PROFILE / GS-001 / ONLINE`
 
-I enjoy developing modern web applications, creating responsive interfaces, implementing backend functionality and designing structured database systems.
+</div>
 
-My focus is on building practical digital solutions while continuously improving my technical and professional skills.
+```text
+╔══════════════════════════════════════════════╗
+║             DEVELOPER INFORMATION            ║
+╠══════════════════════════════════════════════╣
+║  NAME       : G. SANTHIYA                    ║
+║  ROLE       : ASPIRING FULL-STACK DEVELOPER  ║
+║  EDUCATION  : HIGHER NATIONAL DIPLOMA IN IT  ║
+║  SPECIALTY  : WEB APPLICATION DEVELOPMENT   ║
+║  STACK      : PHP / LARAVEL / MYSQL         ║
+║  STATUS     : CONTINUOUSLY DEVELOPING       ║
+╚══════════════════════════════════════════════╝
+```
+
+I'm **G. Santhiya**, an aspiring Full-Stack Web Developer passionate about building modern, functional and user-focused digital applications.
+
+I enjoy transforming creative ideas into practical software solutions through frontend engineering, backend architecture, database management and AI integration.
+
+My development philosophy is simple:
+
+**Think Beyond Limits. Engineer With Purpose. Build With Passion.**
+
+---
+
+<div align="center">
+
+### ⟢ 01 — TECHNOLOGY CORE
+
+`MY DEVELOPMENT ENVIRONMENT`
+
+</div>
 
 <table>
-<tr><td>⌬ <b>Education</b></td><td>Higher National Diploma in IT (HNDIT)</td></tr>
-<tr><td>⌘ <b>Career Goal</b></td><td>Full-Stack Web Developer</td></tr>
-<tr><td>⚙ <b>Core Stack</b></td><td>PHP · Laravel · MySQL</td></tr>
-<tr><td>◈ <b>Interests</b></td><td>Web Development · AI Integration</td></tr>
-<tr><td>↗ <b>Opportunity</b></td><td>6-Month Internship</td></tr>
+<tr>
+<td width="50%" valign="top">
+
+**◈ FRONTEND SYSTEM**
+
+<img src="https://skillicons.dev/icons?i=html,css,js&theme=dark"/>
+
+Responsive interfaces, interactive components and modern web experiences.
+
+</td>
+<td width="50%" valign="top">
+
+**◈ BACKEND ENGINEERING**
+
+<img src="https://skillicons.dev/icons?i=php,laravel&theme=dark"/>
+
+Server-side development, application logic and backend integration.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+**◈ DATA ARCHITECTURE**
+
+<img src="https://skillicons.dev/icons?i=mysql&theme=dark"/>
+
+Relational database design, data organization and management.
+
+</td>
+<td width="50%" valign="top">
+
+**◈ DEVELOPER TOOLKIT**
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,figma&theme=dark"/>
+
+Version control, development environments and UI design.
+
+</td>
+</tr>
+</table>
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/AI_INTEGRATION-Groq-7C3AED?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/LOCAL_SERVER-XAMPP-FB7A24?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/DESIGN-CANVA-00C4CC?style=for-the-badge"/>
+
+</div>
+
+---
+
+<div align="center">
+
+### ⟢ 02 — PROJECT UNIVERSE
+
+`SELECTED SOFTWARE ENGINEERING PROJECTS`
+
+</div>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<h3>01 / 🌿 AYURVEDA AI</h3>
+
+<img src="https://img.shields.io/badge/LARAVEL-FF2D20?style=flat-square&logo=laravel&logoColor=white"/>
+<img src="https://img.shields.io/badge/MYSQL-4479A1?style=flat-square&logo=mysql&logoColor=white"/>
+
+**Ayurveda Knowledge Platform**
+
+A multilingual knowledge platform focused on Sri Lankan indigenous medicine with AI-assisted question-and-answer capabilities.
+
+**ENGINEERED FEATURES**
+
+- Multilingual knowledge support
+- Groq AI integration
+- Dynamic content management
+- Database-driven application
+
+[↗ EXPLORE PROJECT](https://github.com/santhiya739/Ayurveda-Final-Year-Project)
+
+</td>
+<td width="50%" valign="top">
+
+<h3>02 / 🐾 PET CONNECT</h3>
+
+<img src="https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white"/>
+<img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white"/>
+
+**Pet Adoption Platform**
+
+A web platform designed to connect animals with potential adopters through interactive listings and user-friendly interfaces.
+
+**ENGINEERED FEATURES**
+
+- Pet listing system
+- Responsive interface
+- Interactive forms
+- Frontend/backend integration
+
+[↗ EXPLORE PROJECT](https://github.com/santhiya739/Pet-adoption-)
+
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
+
+<h3>03 / ✈ TRAVELEASE</h3>
+
+<img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white"/>
+<img src="https://img.shields.io/badge/MYSQL-4479A1?style=flat-square&logo=mysql&logoColor=white"/>
+<img src="https://img.shields.io/badge/JAVASCRIPT-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/>
+
+**TravelEase Discovery Platform**
+
+A local discovery application that helps users explore tourist attractions, hotels, shops and destinations with map integration.
+
+**ENGINEERED FEATURES**
+
+- Location discovery
+- Interactive map integration
+- User account functionality
+- Database management
+
+</td>
+</tr>
 </table>
 
 ---
 
-<h2 align="center">⚡ &nbsp; TECHNOLOGY STACK</h2>
+<div align="center">
 
-<h3>01 / FRONTEND DEVELOPMENT</h3>
+### ⟢ 03 — GITHUB ACTIVITY MATRIX
 
-<p>
-<img src="https://skillicons.dev/icons?i=html,css,js&theme=dark"/>
-</p>
+`DEVELOPMENT FOOTPRINT`
 
-<h3>02 / BACKEND DEVELOPMENT</h3>
+<img width="100%" src="https://ghchart.rshah.org/22D3EE/santhiya739" alt="GitHub Contribution Matrix"/>
 
-<p>
-<img src="https://skillicons.dev/icons?i=php,laravel&theme=dark"/>
-</p>
+<br/>
 
-<h3>03 / DATABASE TECHNOLOGIES</h3>
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=santhiya739&bg_color=050816&color=67E8F9&line=8B5CF6&point=FFFFFF&area=true&area_color=312E81&hide_border=true&custom_title=DEVELOPER%20ACTIVITY%20TIMELINE"/>
 
-<p>
-<img src="https://skillicons.dev/icons?i=mysql&theme=dark"/>
-</p>
-
-<h3>04 / DEVELOPMENT ENVIRONMENT</h3>
-
-<p>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,figma&theme=dark"/>
-</p>
-
-<h3>05 / ADDITIONAL TOOLS</h3>
-
-<p>
-<img src="https://img.shields.io/badge/XAMPP-FB7A24?style=for-the-badge&logo=xampp&logoColor=white"/>
-<img src="https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white"/>
-<img src="https://img.shields.io/badge/Groq_AI-7C3AED?style=for-the-badge"/>
-</p>
+</div>
 
 ---
 
-<h2 align="center">◈ &nbsp; FEATURED PROJECTS</h2>
+<div align="center">
 
-### 🌿 01. Ayurveda Knowledge Platform
+### ⟢ 04 — PERFORMANCE ANALYTICS
 
-<img src="https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white"/>
-<img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white"/>
-<img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white"/>
-<img src="https://img.shields.io/badge/Groq_AI-7C3AED?style=flat-square"/>
+`LIVE GITHUB PROFILE STATISTICS`
 
-A full-stack platform designed to provide Sri Lankan indigenous medicine and Ayurveda knowledge through multilingual content and AI-assisted question-and-answer functionality.
+<img width="48%" src="https://github-readme-stats.vercel.app/api?username=santhiya739&show_icons=true&hide_border=true&bg_color=050816&title_color=22D3EE&icon_color=A78BFA&text_color=CBD5E1&rank_icon=github&include_all_commits=true"/>
 
-**Key Features**
-- Multilingual knowledge support.
-- AI-assisted question and answer.
-- Database-driven content management.
-- Backend application integration.
+<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=santhiya739&layout=compact&hide_border=true&bg_color=050816&title_color=22D3EE&text_color=CBD5E1"/>
 
-**Repository:** [Ayurveda Knowledge Platform](https://github.com/santhiya739/Ayurveda-Final-Year-Project)
+<br/><br/>
 
-### 🐾 02. Pet Adoption Platform
+<img width="70%" src="https://streak-stats.demolab.com?user=santhiya739&theme=transparent&hide_border=true&ring=8B5CF6&fire=22D3EE&currStreakLabel=22D3EE&sideLabels=BAE6FD&dates=94A3B8"/>
 
-<img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white"/>
-<img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white"/>
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/>
-<img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white"/>
-
-A web-based platform designed to connect animals with potential adopters through pet listings and interactive interfaces.
-
-**Key Features**
-- Responsive user interface.
-- Pet listing and profile presentation.
-- Interactive forms.
-- Frontend and backend integration.
-
-**Repository:** [Pet Adoption Platform](https://github.com/santhiya739/Pet-adoption-)
-
-### ✈ 03. TravelEase Discovery Platform
-
-<img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white"/>
-<img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white"/>
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/>
-
-A local discovery platform that helps users explore tourist attractions, hotels, shops and nearby destinations through map integration.
-
-**Key Features**
-- Local attraction discovery.
-- Map integration.
-- User account functionality.
-- Database management.
+</div>
 
 ---
 
-<h2 align="center">▤ &nbsp; GITHUB CONTRIBUTIONS</h2>
+<div align="center">
 
-<p align="center">
-<img width="100%" src="https://ghchart.rshah.org/22D3EE/santhiya739" alt="Contribution Calendar"/>
-</p>
+### ⟢ 05 — ACADEMIC FOUNDATION
 
-<p align="center">
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=santhiya739&bg_color=080D19&color=BAE6FD&line=8B5CF6&point=22D3EE&area=true&hide_border=true&custom_title=DEVELOPMENT_ACTIVITY"/>
-</p>
+`EDUCATION / PROFESSIONAL DEVELOPMENT`
 
----
+</div>
 
-<h2 align="center">◉ &nbsp; DEVELOPER ANALYTICS</h2>
+<table>
+<tr>
+<td width="20%" align="center">
 
-<p align="center">
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=santhiya739&show_icons=true&hide_border=true&bg_color=080D19&title_color=67E8F9&icon_color=A78BFA&text_color=CBD5E1&rank_icon=github&include_all_commits=true"/>
-</p>
+### 🎓
 
-<p align="center">
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=santhiya739&layout=compact&hide_border=true&bg_color=080D19&title_color=67E8F9&text_color=CBD5E1"/>
-</p>
+</td>
+<td>
 
-<p align="center">
-<img width="80%" src="https://streak-stats.demolab.com?user=santhiya739&theme=transparent&hide_border=true&ring=8B5CF6&fire=22D3EE&currStreakLabel=22D3EE&sideLabels=BAE6FD&dates=94A3B8"/>
-</p>
-
----
-
-<h2 align="center">▣ &nbsp; EDUCATION</h2>
-
-<p align="center">
-<img src="https://img.shields.io/badge/ACADEMIC_QUALIFICATION-HNDIT-6D28D9?style=for-the-badge"/>
-</p>
-
-**Higher National Diploma in Information Technology**
+**HIGHER NATIONAL DIPLOMA IN INFORMATION TECHNOLOGY**
 
 Advanced Technological Institute (ATI)  
 Trincomalee, Sri Lanka
 
-<sub>STATUS: CURRENTLY PURSUING</sub>
+`STATUS : CURRENTLY PURSUING`
+
+</td>
+</tr>
+</table>
 
 ---
-
-<h2 align="center">✧ &nbsp; PROFESSIONAL STRENGTHS</h2>
-
-| AREA | APPROACH |
-|:---|:---|
-| ⌘ Problem Solving | Developing practical solutions |
-| ◈ Collaboration | Working effectively in teams |
-| ⚙ Adaptability | Learning emerging technologies |
-| ⌬ Creativity | Building intuitive interfaces |
-| ↗ Growth | Continuous technical improvement |
-
----
-
-<h2 align="center">↗ &nbsp; LET'S CONNECT</h2>
-
-<p align="center">
-Interested in software development opportunities, collaborative projects, professional networking and industry experience.
-</p>
-
-<p align="center">
-<a href="mailto:lalisasanthiya@gmail.com"><img src="https://img.shields.io/badge/CONTACT_ME-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-<a href="https://www.linkedin.com/in/santhiya-g93/"><img src="https://img.shields.io/badge/CONNECT_ON_LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-</p>
-
-<p align="center">
-<i>"Great software begins with curiosity and grows through continuous learning."</i>
-</p>
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0891B2,50:312E81,100:080D19&height=120&section=footer"/>
+### ⟢ 06 — PROFESSIONAL ATTRIBUTES
 
-**G. SANTHIYA | DESIGN • DEVELOP • INNOVATE**
+`THE ENGINEERING MINDSET`
 
-<sub>THANK YOU FOR VISITING MY DEVELOPER PROFILE</sub>
+</div>
+
+| CORE ATTRIBUTE | APPROACH |
+|:---|:---|
+| ⌘ Analytical Thinking | Breaking complex problems into solutions |
+| ⟡ Creativity | Designing engaging digital experiences |
+| ⚙ Adaptability | Exploring emerging technologies |
+| ⌬ Collaboration | Working effectively with teams |
+| ↗ Continuous Growth | Learning through practical development |
+
+---
+
+<div align="center">
+
+### ⟢ 07 — CONNECTION TERMINAL
+
+`ESTABLISH A PROFESSIONAL CONNECTION`
+
+**Interested in collaboration, internship opportunities and software development.**
+
+<a href="mailto:lalisasanthiya@gmail.com">
+<img src="https://img.shields.io/badge/INITIALIZE_CONTACT-EC4899?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+
+<a href="https://www.linkedin.com/in/santhiya-g93/">
+<img src="https://img.shields.io/badge/CONNECT_NETWORK-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+<a href="https://github.com/santhiya739">
+<img src="https://img.shields.io/badge/EXPLORE_REPOSITORIES-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<br/><br/>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,40:4F46E5,75:312E81,100:020617&height=160&section=footer&animation=fadeIn"/>
+
+### `END OF TRANSMISSION`
+
+**G. SANTHIYA**  
+`DESIGN // DEVELOP // INNOVATE // EVOLVE`
+
+<sub>THANK YOU FOR VISITING MY DIGITAL SPACE.</sub>
 
 </div>
